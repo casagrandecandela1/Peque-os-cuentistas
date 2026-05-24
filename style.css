@@ -1,0 +1,140 @@
+/* ---------------- VARIABLES ---------------- */
+:root {
+    --color-bg: #1E1438;
+    --color-bg-card: #2a1d4e;
+    --color-accent: #6C63FF;
+    --color-accent-hover: #584ee0;
+    --color-cream: #FDF3D2;
+    --color-footer-link-hover: #4B44CC;
+}
+
+/* ---------------- RESET ---------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ---------------- BODY ---------------- */
+body {
+    background-color: var(--color-bg);
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    line-height: 1.5;
+}
+
+/* ---------------- TITULOS ---------------- */
+h1, h2, h3 {
+    font-family: 'Fredoka', sans-serif;
+    margin-bottom: 15px;
+}
+
+/* ---------------- NAVBAR ---------------- */
+.navbar {
+    background-color: var(--color-cream) !important;
+    border-radius: 20px;
+    margin-top: 15px;
+}
+
+/* Quitar border-radius en mobile para que el dropdown no se corte */
+@media (max-width: 991px) {
+    .navbar {
+        border-radius: 12px;
+    }
+}
+
+.navbar-brand img {
+    height: 50px;
+}
+
+.nav-link {
+    color: var(--color-bg) !important;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--color-accent) !important;
+}
+
+/* Estado activo visible */
+.nav-link.active {
+    color: var(--color-accent) !important;
+    font-weight: 600;
+}
+
+/* ---------------- HERO ---------------- */
+.hero img {
+    max-width: 700px;
+    width: 100%;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+}
+
+/* ---------------- CARDS ---------------- */
+.card {
+    background-color: var(--color-bg-card);
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: white;
+}
+
+.card-body {
+    color: white;
+}
+
+/* ---------------- BOTONES ---------------- */
+.btn-primary {
+    background-color: var(--color-accent);
+    border: none;
+    border-radius: 12px;
+    padding: 10px 20px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-accent-hover);
+}
+
+/* ---------------- FOOTER ---------------- */
+footer {
+    background-color: var(--color-cream);
+    color: var(--color-bg);
+}
+
+footer a {
+    text-decoration: none;
+    color: var(--color-bg);
+    transition: color 0.2s ease;
+}
+
+/* Color con contraste WCAG AA sobre fondo crema */
+footer a:hover {
+    color: var(--color-footer-link-hover);
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+}
