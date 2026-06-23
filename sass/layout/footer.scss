@@ -1,0 +1,14 @@
+footer {
+    background-color: $color-cream;
+    color: $color-bg;
+
+    a {
+        text-decoration: none;
+        color: $color-bg;
+        @include transition(color);
+
+        &:hover {
+            color: $color-footer-link-hover
+        }
+    }
+}

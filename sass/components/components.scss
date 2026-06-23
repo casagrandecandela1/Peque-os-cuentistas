@@ -1,0 +1,57 @@
+/*---HERO---*/
+.hero {
+    img {
+        max-width: 700px;
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 3rem;
+
+        @include respond-to(md) {
+            font-size: 2rem;
+        }
+    }
+
+    p {
+        font-size: 1.2rem;
+
+        @include respond-to(md) {
+            font-size: 1rem;
+        }
+    }
+}
+
+/*---CARDS---*/
+.card {
+    background-color: $color-bg-card;
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+
+    img {
+        height: 250px;
+        object-fit: cover;
+    }
+
+    &-title {
+        color: white;
+    }
+
+    &-body {
+        color: white;
+    }
+}
+
+/*---BUTTONS---*/
+.btn-primary {
+    background-color: $color-accent;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 20 px;
+    @include transition(background-color);
+
+    &::hover {
+        background-color: $color-accent-hover;
+    }
+}
