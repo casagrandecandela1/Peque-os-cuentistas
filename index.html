@@ -6,89 +6,72 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Inicio - Pequeños cuentistas</title>
-
-    <!-- Fuentes -->
+    <!--Link para fuente de Google-->
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
-
-    <!-- Bootstrap -->
+    <!--Link al Boostrap-->
     <link 
         href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
         rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
         crossorigin="anonymous"
     >
-
-    <!-- CSS propio -->
+    <!-- Link al CSS-->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- HEADER -->
+    <!-- ===== ENCABEZADO ===== -->
     <header>
 
-        <!-- NAVBAR -->
-        <nav class="navbar navbar-expand-lg" aria-label="Menú principal">
+        <!-- ===== NAVBAR ===== -->
+        <nav class="navbar navbar-expand-lg barra de navegación" aria-label="Menú principal">
 
-            <div class="container">
+            <div class="contenedor de logo">
 
-                <!-- LOGO -->
+                <!-- ===== LOGO ===== -->
                 <a class="navbar-brand" href="#">
                     <img 
-                        src="img/logo.png" 
-                        alt="Logo de Pequeños cuentistas"
-                        width="70"
-                    >
+                        src="img/logo.png" alt="Logo de Pequeños cuentistas" width="70" >
                 </a>
 
-                <!-- BOTÓN HAMBURGUESA -->
+                <!-- Boton de menú para celular -->
                 <button 
-                    class="navbar-toggler" 
-                    type="button" 
-                    data-bs-toggle="collapse"
-                    data-bs-target="#menu"
-                    aria-controls="menu"
-                    aria-expanded="false"
-                    aria-label="Abrir menú de navegación"
-                >
+                    class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu principal"
+                    aria-expanded="false" aria-label="Abrir menú de navegación" >
+                
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
-                <!-- MENÚ -->
+                <!-- Links del nav bar -->
                 <div class="collapse navbar-collapse" id="menu">
 
-                    <ul class="navbar-nav ms-auto">
+                    <ul class="navbar-nav ms-auto lista-menu"> <!-- Acá pongo todas las pestañas de mi pagina -->
 
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">
-                                Inicio
-                            </a>
+                            <a class="nav-link active" aria-current="page" href="#"> Inicio </a>
+                                   
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="pages/Leer.html">
-                                Leer historias
-                            </a>
+                            <a class="navbar-link" href="pages/Leer.html"> Leer historias </a>
+                            
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="pages/Crear.html">
-                                Crear historia
-                            </a>
+                            <a class="navbar-link" href="pages/Crear.html"> Crear historia </a>
+                                   
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="pages/Personajes.html">
-                                Personajes
-                            </a>
+                            <a class="navbar-link" href="pages/Personajes.html"> Personajes </a>
+                                   
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="pages/Nosotros.html">
-                                Sobre nosotros
-                            </a>
+                            <a class="navbar-link" href="pages/Nosotros.html"> Sobre nosotros </a>
+                                 
                         </li>
-
                     </ul>
 
                 </div>
@@ -100,34 +83,23 @@
     </header>
 
     <!-- MAIN -->
-    <main class="container py-5">
+    <main class="container py-5"> <!--espaciado vertical de boostrap-->
 
-        <!-- HERO: se agrega clase "hero" para que los estilos CSS funcionen -->
         <section class="hero text-center mb-5">
 
-            <img 
-                src="img/img.png" 
-                alt="Personajes ilustrados de cuentos infantiles"
-                class="img-fluid mb-4 rounded"
-            >
+            <img src="img/img.png"  alt="Personajes de cuentos infantiles"  class="img-fluid mb-4 rounded" >
 
-            <h1 class="display-4">
-                Pequeños cuentistas
-            </h1>
+            <h1 class="Titulo principal"> Pequeños cuentistas </h1>
 
-            <p class="lead">
-                Un lugar donde podrás leer y crear historias mágicas
-            </p>
-
+            <p class="leyenda del sitio"> Un lugar donde podrás leer y crear historias mágicas  </p>
+                
         </section>
 
         <!-- CUENTOS DESTACADOS -->
         <section class="destacados" aria-labelledby="titulo-destacados">
 
-            <h2 id="titulo-destacados" class="text-center mb-4">
-                Cuentos destacados
-            </h2>
-
+            <h2 id="titulo-destacados" class="text-center mb-4"> Cuentos destacados </h2>
+                
             <!-- GRID RESPONSIVE -->
             <div class="row g-4">
 
@@ -137,19 +109,17 @@
                     <div class="card h-100 shadow-sm">
 
                         <img 
-                            src="img/cuento1.jpg"
-                            class="card-img-top"
-                            alt="Portada del cuento 1"
+                            src="img/cuento-dragon.jpg" class="card-img-top imagen-cuento" alt="Portada cuento 1"   
                         >
 
                         <div class="card-body text-center">
 
-                            <h3 class="card-title h5">
-                                Cuento 1
+                            <h3 class="titulo tarjeta"> Cuento 1
+
                             </h3>
 
-                            <a href="pages/Leer.html" class="btn btn-primary">
-                                Leer
+                            <a href="pages/Leer.html" class="btn boton-leer"> Leer
+                                
                             </a>
 
                         </div>
@@ -161,22 +131,21 @@
                 <!-- CARD 2 -->
                 <div class="col-md-4">
 
-                    <div class="card h-100 shadow-sm">
+                    <div class="card h-100 shadow-sm tarjeta cuento">
 
                         <img 
-                            src="img/cuento2.jpg"
-                            class="card-img-top"
-                            alt="Portada del cuento 2"
+                            src="img/dragon.jpg" class="card-img-top" alt="Portada cuento 2"                  
+                            
                         >
 
                         <div class="card-body text-center">
 
-                            <h3 class="card-title h5">
-                                Cuento 2
+                            <h3 class="titulo tarjeta"> Cuento 2
+                                
                             </h3>
 
-                            <a href="pages/Leer.html" class="btn btn-primary">
-                                Leer
+                            <a href="pages/Leer.html" class="btn btn-boton leer"> Leer
+                                
                             </a>
 
                         </div>
@@ -188,21 +157,20 @@
                 <!-- CARD 3 -->
                 <div class="col-md-4">
 
-                    <div class="card h-100 shadow-sm">
+                    <div class="card cuento">
 
                         <img 
-                            src="img/cuento3.jpg"
-                            class="card-img-top"
-                            alt="Portada del cuento 3"
+                            src="img/hadas.jpg" class="card-img-top imagen cuento" alt="Portada cuento 3"
+                                                     
                         >
 
                         <div class="card-body text-center">
 
-                            <h3 class="card-title h5">
-                                Cuento 3
+                            <h3 class="titulo tarjeta"> Cuento 3
+                                
                             </h3>
 
-                            <a href="pages/Leer.html" class="btn btn-primary">
+                            <a href="pages/Leer.html" class="btn boton leer">
                                 Leer
                             </a>
 
@@ -218,31 +186,27 @@
 
     </main>
 
-    <!-- FOOTER -->
-    <footer class="py-4 mt-5">
+    <!-- FOOTER o pie de pagina -->
+    <footer class="pie de pagina">
 
         <div class="container text-center">
 
-            <p>
-                Proyecto "Pequeños cuentistas" | Todos los derechos reservados
-            </p>
+            <p> Proyecto "Pequeños cuentistas" | Todos los derechos reservados </p>
+                
+            <p> Curso de Desarrollo Web </p>
+                
+            <p> Desarrollado por Candela Casagrande </p>
+                
+            
 
-            <p>
-                Curso de Desarrollo Web
-            </p>
+            <!-- LINKS FOOTER-->
+            <nav class= "acceso footer" aria-label="Accesos directos">
 
-            <p>
-                Desarrollado por Candela Casagrande
-            </p>
-
-            <!-- LINKS -->
-            <nav aria-label="Accesos directos">
-
-                <h3 class="h5 mt-4">
-                    Accesos directos
+                <h3 class="h5 mt-4"> Accesos directos
+                    
                 </h3>
 
-                <ul class="list-unstyled">
+                <ul class="list-unstyled lista footer">
 
                     <li>
                         <a href="../index.html">
