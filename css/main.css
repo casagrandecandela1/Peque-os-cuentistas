@@ -1,0 +1,165 @@
+@charset "UTF-8";
+/*---COLORES---*/
+/*---TIPOGRAFIAS---*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1E1438;
+  font-family: "Poppins", sans-serif;
+  color: #ffffff;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  font-family: "Fredoka", sans-serif;
+  margin-bottom: 15px;
+}
+
+.hero img {
+  max-height: 450px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  width: 100%;
+}
+
+.Titulo-principal {
+  font-family: "Fredoka", sans-serif;
+}
+
+.navbar {
+  background-color: #FDF3D2 !important;
+  border-radius: 20px;
+  margin-top: 15px;
+}
+.navbar-brand img {
+  height: 50px;
+}
+
+.nav-link {
+  color: #1E1438 !important;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+.nav-link:hover {
+  color: #6C63FF !important;
+}
+.nav-link.active {
+  color: #6C63FF !important;
+  font-weight: 600;
+}
+
+footer {
+  background-color: #FDF3D2;
+  color: #1E1438;
+}
+footer a {
+  text-decoration: none;
+  color: #1E1438;
+  transition: color 0.2s ease;
+}
+footer a:hover {
+  color: #4B44CC;
+}
+
+/*---HERO---*/
+.hero img {
+  max-width: 100%;
+  height: auto;
+  max-height: 450px;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.hero h1 {
+  font-size: 3rem;
+}
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+.hero p {
+  font-size: 1.2rem;
+}
+@media (max-width: 768px) {
+  .hero p {
+    font-size: 1rem;
+  }
+}
+
+/*---CARDS---*/
+.card {
+  background-color: #2a1d4e;
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.card img.card-img-top {
+  width: 100%;
+  height: auto;
+  max-height: 280px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  -o-object-position: center;
+     object-position: center;
+  display: block;
+}
+.card-title {
+  color: white;
+}
+.card-body {
+  color: white;
+  padding-bottom: 1.5rem;
+}
+.card p, .card h2, .card h3 {
+  color: white;
+}
+
+.destacados {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+/*---BUTTONS---*/
+.btn-primary {
+  background-color: #6C63FF;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  transition: background-color 0.2s ease;
+}
+.btn-primary:hover {
+  background-color: #584ee0;
+}
+
+/* ---------------- FORMULARIO ---------------- */
+.form-control {
+  background-color: var(--color-bg) !important;
+  color: white !important;
+  border: 1px solid var(--color-accent) !important;
+}
+.form-label {
+  color: white !important;
+}
+
+.card .form-control {
+  background-color: var(--color-bg) !important;
+  color: white !important;
+  border: 1px solid var(--color-accent) !important;
+}
+
+/*--- SECCIÓN NOSOTROS---*/
+.img-poster {
+  max-height: 520px;
+  width: auto;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+@media (max-width: 768px) {
+  .img-poster {
+    max-height: 380px;
+  }
+}/*# sourceMappingURL=main.css.map */

@@ -18,3 +18,16 @@ h1, h2, h3 {
     font-family: $font-titles;
     margin-bottom: 15px;
 }
+
+// ---------------- BANNER ----------------
+.hero {
+    img {
+        max-height: 450px; 
+        object-fit: contain; 
+        width: 100%;
+    }
+}
+
+.Titulo-principal {
+    font-family: 'Fredoka', sans-serif; 
+}

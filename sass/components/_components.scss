@@ -1,0 +1,101 @@
+/*---HERO---*/
+.hero {
+    img {
+        max-width: 100%; 
+        height: auto;   
+        max-height: 450px;
+        object-fit: contain; 
+    }
+
+    h1 {
+        font-size: 3rem;
+
+        @include respond-to(md) {
+            font-size: 2rem;
+        }
+    }
+
+    p {
+        font-size: 1.2rem;
+
+        @include respond-to(md) {
+            font-size: 1rem;
+        }
+    }
+}
+
+/*---CARDS---*/
+.card {
+    background-color: $color-bg-card;
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+
+    img.card-img-top {
+        width: 100%;
+        height: auto;        
+        max-height: 280px; 
+        object-fit: contain; 
+        object-position: center;
+        display: block;
+    }
+
+    &-title {
+        color: white;
+    }
+
+    &-body {
+        color: white;
+        padding-bottom: 1.5rem;
+    }
+
+    p, h2, h3 {
+        color: white;
+    }
+}
+
+.destacados {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+/*---BUTTONS---*/
+.btn-primary {
+    background-color: $color-accent;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 20px;
+    @include transition(background-color);
+
+    &:hover {
+        background-color: $color-accent-hover;
+    }
+}
+
+/* ---------------- FORMULARIO ---------------- */
+.form {
+    &-control {
+        background-color: var(--color-bg) !important;
+        color: white !important;
+        border: 1px solid var(--color-accent) !important;
+    }
+
+    &-label {
+        color: white !important;
+    }
+}
+.card .form-control {
+    background-color: var(--color-bg) !important;
+    color: white !important;
+    border: 1px solid var(--color-accent) !important;
+}
+
+/*--- SECCIÓN NOSOTROS---*/
+.img-poster {
+    max-height: 520px; 
+    width: auto;       
+    object-fit: contain;
+    
+    @media (max-width: 768px) {
+        max-height: 380px; 
+    }
+}

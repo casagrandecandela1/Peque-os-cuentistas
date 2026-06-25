@@ -6,31 +6,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Sobre nosotros - Pequeños cuentistas</title>
-
-    <!--Link al Boostrap-->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <!--Boostrap-->
     <link 
         href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
         rel="stylesheet"
     >
-
-    <!-- Link al CSS-->
-    <link rel="stylesheet" href="../style.css">
-
+    <!--CSS-->
+    <link rel="stylesheet" href="../css/main.css">
 </head>
 
+<!-- ===== ENCABEZADO ===== -->
 <body>
-
-    <!-- ===== ENCABEZADO ===== -->
+    <!-- ===== NAVBAR ===== -->
     <header>
-        <!-- ===== NAVBAR ===== -->
-        <nav class="navbar navbar-expand-lg bg-light shadow-sm">
-
+        <nav class="navbar navbar-expand-lg barra de navegación" aria-label="Menú principal">
             <div class="container">
-
                 <a class="navbar-brand" href="../index.html">
                     Pequeños cuentistas
                 </a>
-<!-- Boton de menú para celular -->
                 <button 
                     class="navbar-toggler"
                     type="button"
@@ -42,228 +36,96 @@
                 >
                     <span class="navbar-toggler-icon"></span>
                 </button>
-<!-- Links del nav bar -->
                 <div class="collapse navbar-collapse" id="menu">
-
-                    <ul class="navbar-nav ms-auto">
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="../index.html">
-                                Inicio
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="Leer.html">
-                                Leer cuentos
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="Crear.html">
-                                Crear cuento
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="Personajes.html">
-                                Personajes
-                            </a>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link active" href="#">
-                                Sobre nosotros
-                            </a>
-                        </li>
-
+                    <ul class="navbar-nav ms-auto lista-menu">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Leer.html">Leer cuentos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Crear.html">Crear cuento</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Personajes.html">Personajes</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Sobre nosotros</a></li>
                     </ul>
-
                 </div>
-
             </div>
-
         </nav>
-
     </header>
 
-    <!-- MAIN -->
     <main class="container py-5">
 
-        <!-- TITULO -->
         <section class="text-center mb-5">
-
-            <h1>
+            <h1 class="Titulo-principal text-white display-4 fw-bold">
                 Sobre nosotros
             </h1>
-
-            <p class="lead">
+            <p class="lead text-white-50">
                 Conocé más sobre este proyecto lleno de imaginación
             </p>
-
         </section>
 
-        <!-- INFORMACION -->
-        <section class="mb-5">
-
-            <div class="card p-4 shadow-sm">
-
-                <div class="row align-items-center">
-
-                    <!-- TEXTO -->
-                    <div class="col-md-6">
-
-                        <h2 class="mb-3">
-                            Nuestra historia
-                        </h2>
-
-                        <p>
-                            Pequeños cuentistas nació como un espacio creativo
-                            donde niños y familias pueden descubrir historias
-                            mágicas, personajes únicos y aventuras inolvidables.
-                        </p>
-
-                        <p>
-                            El objetivo del proyecto es incentivar la imaginación,
-                            la lectura y la creatividad mediante cuentos
-                            interactivos y personajes fantásticos.
-                        </p>
-
-                    </div>
-
-                    <!-- IMAGEN -->
-                    <div class="col-md-6 text-center">
-
-                        <img 
-                            src="../img/nosotros.jpg"
-                            alt="Niños leyendo cuentos"
-                            class="img-fluid rounded"
-                        >
-
-                    </div>
-
-                </div>
-
+        <section class="mb-5 text-center">
+            <div class="mb-5">
+                <img 
+                    src="../img/nosotros.jpg" 
+                    alt="Niña leyendo un libro mágico" 
+                    class="img-fluid rounded img-poster shadow"
+                >
             </div>
 
+            <div class="card p-4 p-md-5 shadow-sm text-start mx-auto" style="max-width: 750px;">
+                <h2 class="mb-4 text-center">
+                    Nuestra historia
+                </h2>
+                <p class="lead mb-3 text-white-50">
+                    Pequeños cuentistas nació como un espacio creativo
+                    donde niños y familias pueden descubrir historias
+                    mágicas, personajes únicos y aventuras inolvidables.
+                </p>
+                <p class="mb-0 text-white-50">
+                    El objetivo del proyecto es incentivar la imaginación,
+                    la lectura y la creatividad mediante cuentos
+                    interactivos y personajes fantásticos.
+                </p>
+            </div>
         </section>
-
-        <!-- FORMULARIO -->
+    <!-- FORMULARIO -->
         <section>
-
-            <div class="card p-4 shadow-sm">
-
+            <div class="card p-4 shadow-sm mx-auto" style="max-width: 750px;">
                 <h2 class="text-center mb-4">
                     Dejanos tus comentarios
                 </h2>
 
-                <form 
-                    aria-label="Formulario de comentarios"
-                    novalidate
-                >
-
-                    <!-- NOMBRE -->
+                <form aria-label="Formulario de comentarios" novalidate>
                     <div class="mb-3">
-
-                        <label 
-                            for="form-nombre"
-                            class="form-label"
-                        >
-                            Nombre
-                        </label>
-
-                        <input
-                            type="text"
-                            id="form-nombre"
-                            class="form-control"
-                            required
-                            aria-required="true"
-                        >
-
+                        <label for="form-nombre" class="form-label">Nombre</label>
+                        <input type="text" id="form-nombre" class="form-control" required aria-required="true">
                     </div>
 
-                    <!-- EMAIL -->
                     <div class="mb-3">
-
-                        <label 
-                            for="form-mail"
-                            class="form-label"
-                        >
-                            Correo electrónico
-                        </label>
-
-                        <input
-                            type="email"
-                            id="form-mail"
-                            class="form-control"
-                            required
-                            aria-required="true"
-                        >
-
+                        <label for="form-mail" class="form-label">Correo electrónico</label>
+                        <input type="email" id="form-mail" class="form-control" required aria-required="true">
                     </div>
 
-                    <!-- MENSAJE -->
                     <div class="mb-4">
-
-                        <label 
-                            for="form-text"
-                            class="form-label"
-                        >
-                            Comentario
-                        </label>
-
-                        <textarea
-                            id="form-text"
-                            class="form-control"
-                            rows="5"
-                            required
-                            aria-required="true"
-                        ></textarea>
-
+                        <label for="form-text" class="form-label">Comentario</label>
+                        <textarea id="form-text" class="form-control" rows="5" required aria-required="true"></textarea>
                     </div>
 
-                    <!-- BOTON -->
-                    <button 
-                        type="submit"
-                        class="btn btn-primary w-100"
-                    >
+                    <button type="submit" class="btn btn-primary w-100">
                         Enviar comentario
                     </button>
-
                 </form>
-
             </div>
-
         </section>
 
     </main>
-
-    <!-- FOOTER -->
-    <footer class="bg-light py-4 mt-5">
-
+    <!-- FORMULARIO -->
+    <footer class="pie-de-pagina">
         <div class="container text-center">
-
-            <p>
-                Proyecto "Pequeños cuentistas" | Todos los derechos reservados
-            </p>
-
-            <p>
-                Curso de Desarrollo Web
-            </p>
-
-            <p>
-                Desarrollado por Candela Casagrande
-            </p>
-
+            <p>Proyecto "Pequeños cuentistas" | Todos los derechos reservados</p>
+            <p>Curso de Desarrollo Web</p>
+            <p>Desarrollado por Candela Casagrande</p>
         </div>
-
     </footer>
 
-    <!-- JS -->
-    <script 
-        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
-    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
-
 </html>

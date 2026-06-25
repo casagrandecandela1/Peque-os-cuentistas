@@ -16,7 +16,7 @@
         crossorigin="anonymous"
     >
     <!-- Link al CSS-->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../css/main.css">
 </head>
 
 <body>
@@ -27,7 +27,7 @@
         <!-- ===== NAVBAR ===== -->
         <nav class="navbar navbar-expand-lg barra de navegación" aria-label="Menú principal">
 
-            <div class="contenedor de logo">
+            <div class="container">
 
                 <!-- ===== LOGO ===== -->
                 <a class="navbar-brand" href="#">
@@ -54,22 +54,22 @@
                         </li>
 
                         <li class="nav-item">
-                            <a class="navbar-link" href="pages/Leer.html"> Leer historias </a>
+                            <a class="nav-link" href="pages/Leer.html"> Leer historias </a>
                             
                         </li>
 
                         <li class="nav-item">
-                            <a class="navbar-link" href="pages/Crear.html"> Crear historia </a>
+                            <a class="nav-link" href="pages/Crear.html"> Crear historia </a>
                                    
                         </li>
 
                         <li class="nav-item">
-                            <a class="navbar-link" href="pages/Personajes.html"> Personajes </a>
+                            <a class="nav-link" href="pages/Personajes.html"> Personajes </a>
                                    
                         </li>
 
                         <li class="nav-item">
-                            <a class="navbar-link" href="pages/Nosotros.html"> Sobre nosotros </a>
+                            <a class="nav-link" href="pages/Nosotros.html"> Sobre nosotros </a>
                                  
                         </li>
                     </ul>
@@ -85,13 +85,12 @@
     <!-- MAIN -->
     <main class="container py-5"> <!--espaciado vertical de boostrap-->
 
-        <section class="hero text-center mb-5">
+        <section class="hero text-center mb-5" aria-label="Banner de bienvenida">
 
-            <img src="img/img.png"  alt="Personajes de cuentos infantiles"  class="img-fluid mb-4 rounded" >
+            <img src="img/img.png" alt="Personajes de cuentos infantiles" class="img-fluid w-100 rounded shadow-sm mb-4">
 
-            <h1 class="Titulo principal"> Pequeños cuentistas </h1>
-
-            <p class="leyenda del sitio"> Un lugar donde podrás leer y crear historias mágicas  </p>
+            <h1 class="Titulo-principal display-4 fw-bold text-white mb-2"> Pequeños cuentistas </h1>
+            <p class="leyenda-del-sitio lead text-white-50"> Un lugar donde podrás leer y crear historias mágicas </p>
                 
         </section>
 
@@ -114,7 +113,7 @@
 
                         <div class="card-body text-center">
 
-                            <h3 class="titulo tarjeta"> Cuento 1
+                            <h3 class="titulo tarjeta"> Peter y el dragón
 
                             </h3>
 
@@ -131,7 +130,7 @@
                 <!-- CARD 2 -->
                 <div class="col-md-4">
 
-                    <div class="card h-100 shadow-sm tarjeta cuento">
+                    <div class="card h-100 shadow-sm">
 
                         <img 
                             src="img/dragon.jpg" class="card-img-top" alt="Portada cuento 2"                  
@@ -140,11 +139,11 @@
 
                         <div class="card-body text-center">
 
-                            <h3 class="titulo tarjeta"> Cuento 2
+                            <h3 class="titulo tarjeta"> Dino y Leo
                                 
                             </h3>
 
-                            <a href="pages/Leer.html" class="btn btn-boton leer"> Leer
+                            <a href="pages/Leer.html" class="btn btn-boton-leer"> Leer
                                 
                             </a>
 
@@ -157,20 +156,20 @@
                 <!-- CARD 3 -->
                 <div class="col-md-4">
 
-                    <div class="card cuento">
+                    <div class="card h-100 shadow-sm">
 
                         <img 
-                            src="img/hadas.jpg" class="card-img-top imagen cuento" alt="Portada cuento 3"
+                            src="img/hadas.jpg" class="card-img-top imagen-cuento" alt="Portada cuento 3"
                                                      
                         >
 
                         <div class="card-body text-center">
 
-                            <h3 class="titulo tarjeta"> Cuento 3
+                            <h3 class="titulo tarjeta"> Molly y Mimi las hadas
                                 
                             </h3>
 
-                            <a href="pages/Leer.html" class="btn boton leer">
+                            <a href="pages/Leer.html" class="btn boton-leer">
                                 Leer
                             </a>
 
@@ -187,7 +186,7 @@
     </main>
 
     <!-- FOOTER o pie de pagina -->
-    <footer class="pie de pagina">
+    <footer class="pie-de-pagina">
 
         <div class="container text-center">
 
